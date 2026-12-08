@@ -2,470 +2,155 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Sanjay L is an IT auditor in Bengaluru. Explore his SOX testing, IT controls, and audit automation portfolio.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sanjay L — IT audit, SOX testing and audit analytics portfolio.">
 <meta name="theme-color" content="#112c26">
-<title>Sanjay L · IT Audit Portfolio</title>
+<title>Sanjay L | IT Audit Portfolio</title>
 <style>
-:root{color-scheme:light;--paper:#f7f7f1;--white:#fff;--ink:#182d27;--muted:#4c6158;--dark:#112c26;--deep:#0b211b;--green:#206451;--lime:#daf3a8;--line:#cbd7ce;--soft:#eaf1e9;--radius:1.15rem}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:5.25rem}
-body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.64 Inter,Geist,system-ui,sans-serif}
-button{font:inherit}
-a{color:var(--green);text-underline-offset:.22em}
-button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d08b32;outline-offset:4px}
-h1,h2,h3,p,dl,dd{margin:0}
-h1,h2,h3{line-height:1.1}
-h2{font-size:clamp(2.15rem,5vw,3.65rem);letter-spacing:-.055em}
-h3{letter-spacing:-.025em}
-section{scroll-margin-top:.7rem}
-.shell{width:min(100% - 3rem,1150px);margin-inline:auto}
-.skip{position:absolute;z-index:9;left:1rem;top:1rem;background:white;padding:.6rem;transform:translateY(-180%)}
-.skip:focus{transform:none}
-
-.site-header{position:sticky;top:0;z-index:3;background:var(--paper);border-bottom:1px solid var(--line)}
-.site-nav{display:flex;align-items:center;gap:1.25rem;min-height:4.4rem;justify-content:space-between}
-.brand{text-decoration:none;color:var(--ink);font-weight:800;white-space:nowrap;display:flex;align-items:center;gap:.6rem}
-.brand-mark{display:grid;place-items:center;background:var(--dark);color:var(--lime);width:2.15rem;height:2.15rem;border-radius:.65rem;font-size:.8rem}
-.nav-links{display:flex;gap:clamp(.8rem,3vw,2rem);align-items:center}
-.nav-links a{font-size:.9rem;text-decoration:none;color:var(--muted)}
-.nav-links a:hover{color:var(--green);text-decoration:underline}
-.nav-links .contact-link{border:1px solid var(--line);border-radius:100px;padding:.35rem .85rem;color:var(--ink)}
-
-.hero{background:var(--dark);color:#f4f8ef;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;pointer-events:none;inset:0;background:radial-gradient(ellipse at 84% 35%,#2e625039,transparent 56%)}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(2rem,6vw,5.5rem);align-items:center;padding-block:clamp(3.4rem,8vw,7rem)}
-.kicker{font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;font-weight:750;color:var(--green)}
-.hero .kicker,.contact-panel .kicker{color:var(--lime)}
-h1{font:400 clamp(3.1rem,6.8vw,6rem)/.98 "Instrument Serif",Georgia,serif;letter-spacing:-.055em;margin-block:.8rem 1.3rem;max-width:12ch}
-h1 em{color:var(--lime);font-weight:400}
-.hero-copy{color:#d4e2d8;max-width:53ch}
-.actions{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.35rem}
-.button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:.6rem;padding:.55rem .95rem;background:var(--lime);color:var(--deep);text-decoration:none;font-weight:750;border:1px solid transparent}
-.button.secondary{color:#f3fbf3;border-color:#628477;background:transparent}
-.button:hover{text-decoration:underline}
-.board{border:1px solid #567568;border-radius:var(--radius);background:#0b211b;padding:clamp(1rem,3vw,1.6rem);box-shadow:0 18px 70px #071a1480}
-.board h2{font-size:1.28rem;letter-spacing:-.035em;margin-bottom:.85rem}
-.method{list-style:none;padding:0;margin:0}
-.method li{display:grid;grid-template-columns:auto 1fr;gap:.75rem;padding:.78rem 0;border-top:1px solid #34574b;align-items:start}
-.method strong{display:block;color:#eef6ec;line-height:1.25}
-.method p{color:#b3cbbf;font-size:.88rem;margin-top:.15rem}
-.method b{color:var(--lime);font:600 .72rem/1.7 "IBM Plex Mono",monospace}
-.stats-wrap{border-bottom:1px solid var(--line)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr)}
-.stats>div{padding:1.15rem 1.1rem;border-right:1px solid var(--line)}
-.stats>div:first-child{padding-left:0}
-.stats>div:last-child{border-right:0}
-.stats dt{font-weight:800;font-size:1.25rem}
-.stats dd{color:var(--muted);font-size:.89rem}
-
-.section{padding-block:clamp(3.1rem,7vw,5.5rem);border-bottom:1px solid var(--line)}
-.intro{margin-top:.68rem;color:var(--muted);max-width:64ch}
-.section h2{margin-top:.42rem}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.45rem}
-.card{padding:1.25rem;background:var(--white);border:1px solid var(--line);border-radius:var(--radius)}
-.card h3{font-size:1.35rem}
-.card p{margin-top:.45rem;color:var(--muted)}
-.card .kicker{margin:0 0 .55rem;color:var(--green)}
-
-.system-layout{display:grid;grid-template-columns:1.45fr 1fr;gap:1rem;margin-top:1.4rem;align-items:start}
-.bubble-zone{padding:1.05rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;background:var(--soft);border:1px solid var(--line);border-radius:var(--radius)}
-.bubble{min-height:5.1rem;padding:.65rem .35rem;border:1px solid #b7cabe;border-radius:2rem;background:white;display:grid;place-items:center;align-content:center;gap:.2rem;cursor:pointer;color:var(--ink);font-weight:750;font-size:.84rem;transition:transform .18s,box-shadow .18s,border-color .18s;min-width:0;text-align:center;overflow-wrap:anywhere}
-.bubble:hover{transform:translateY(-4px);box-shadow:0 7px 15px #15382c20}
-.bubble[aria-pressed=true]{border:2px solid var(--green);background:#fbfff6}
-.bubble img{max-width:73px;width:85%;height:23px;object-fit:contain;display:block}
-.bubble img.broken{display:none}
-.bubble-name{display:block}
-.tab-row{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:1rem}
-.filter{background:white;color:var(--ink);border:1px solid var(--line);border-radius:100px;padding:.43rem .85rem;min-height:44px;cursor:pointer;font-size:.86rem;font-weight:650}
-.filter[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:white}
-.system-detail{min-height:17.4rem}
-.system-detail h3{font-size:1.65rem}
-.system-detail .kicker{margin:0 0 .5rem}
+:root{--paper:#f7f7f1;--white:#fff;--ink:#182d27;--muted:#4c6158;--dark:#112c26;--deep:#0b211b;--green:#206451;--lime:#daf3a8;--line:#cbd7ce;--soft:#eaf1e9;--radius:1.15rem}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}a{color:var(--green);text-underline-offset:.2em}button{font:inherit}h1,h2,h3,p,dl,dd{margin:0}h1,h2,h3{line-height:1.1}h2{font-size:clamp(2rem,5vw,3.5rem);letter-spacing:-.05em}h3{letter-spacing:-.02em}.shell{width:min(100% - 2.5rem,1150px);margin:auto}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:white;padding:.6rem;z-index:9}
+.site-header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}.site-nav{min-height:4.3rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);font-weight:800;white-space:nowrap}.brand-mark{display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:.65rem;background:var(--dark);color:var(--lime);font-size:.8rem}.nav-links{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}.nav-links a{text-decoration:none;color:var(--muted);font-size:.9rem}
+.hero{background:var(--dark);color:#f4f8ef;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:center;padding:clamp(3rem,8vw,6.5rem) 0}.kicker{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:750;color:var(--green)}.hero .kicker,.contact .kicker{color:var(--lime)}h1{font:400 clamp(3rem,7vw,6rem)/.98 Georgia,serif;letter-spacing:-.055em;margin:.8rem 0 1.2rem;max-width:12ch}h1 em{color:var(--lime)}.hero-copy{max-width:52ch;color:#d4e2d8}.actions{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.2rem}.button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:.55rem .95rem;border-radius:.6rem;background:var(--lime);color:var(--deep);text-decoration:none;font-weight:750;border:1px solid transparent}.button.secondary{background:transparent;color:white;border-color:#628477}.board{padding:1.4rem;border:1px solid #567568;border-radius:var(--radius);background:var(--deep)}.board h2{font-size:1.3rem;margin-bottom:.8rem;letter-spacing:0}.method{list-style:none;padding:0}.method li{display:grid;grid-template-columns:auto 1fr;gap:.8rem;padding:.8rem 0;border-top:1px solid #34574b}.method b{color:var(--lime);font-size:.75rem}.method strong{color:#eef6ec}.method p{color:#b3cbbf;font-size:.9rem;margin-top:.15rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}.stats div{padding:1rem;border-right:1px solid var(--line)}.stats div:first-child{padding-left:0}.stats div:last-child{border:0}.stats dt{font-weight:800;font-size:1.2rem}.stats dd{color:var(--muted);font-size:.9rem}
+.section{padding:clamp(3rem,7vw,5rem) 0;border-bottom:1px solid var(--line)}.section h2{margin-top:.4rem}.intro{margin-top:.65rem;color:var(--muted);max-width:68ch}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}.card{padding:1.2rem;background:var(--white);border:1px solid var(--line);border-radius:var(--radius)}.card h3{font-size:1.3rem}.card p{margin-top:.45rem;color:var(--muted)}
+.feature{margin-top:1.4rem;background:white;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}.feature-top{padding:1.35rem}.feature h3{font-size:clamp(1.5rem,3vw,2.1rem);margin-top:.3rem}.feature-top p:last-child{margin-top:.5rem;color:var(--muted);max-width:75ch}.steps{display:grid;grid-template-columns:repeat(3,1fr);background:var(--soft);border-top:1px solid var(--line)}.steps div{padding:1rem 1.2rem}.steps div+div{border-left:1px solid var(--line)}.steps dt{font-weight:750}.steps dd{color:var(--muted);font-size:.9rem;margin-top:.25rem}.demo,.case{padding:1rem 1.2rem;background:white;border:1px solid var(--line);border-radius:.8rem}.demo{margin-top:1rem}.demo summary,.case summary{cursor:pointer;font-weight:750}.demo p,.case p{margin:.5rem 0;color:var(--muted)}.demo table{width:100%;border-collapse:collapse;margin:.6rem 0;font-size:.9rem}.demo th,.demo td{padding:.5rem;text-align:left;border-bottom:1px solid var(--line)}.demo th{background:var(--soft)}.demo label{display:flex;align-items:center;gap:.5rem;font-weight:650}.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1rem}.case dl{margin-top:.5rem}.case dt{font-weight:750;margin-top:.5rem}.case dd{color:var(--muted)}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}.filter{min-height:42px;padding:.4rem .85rem;border:1px solid var(--line);border-radius:99px;background:white;color:var(--ink);font-weight:650;cursor:pointer}.filter[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}
+.system-layout{display:grid;grid-template-columns:1.4fr 1fr;gap:1rem;margin-top:1.2rem;align-items:start}.bubble-zone{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;padding:1rem;background:var(--soft);border:1px solid var(--line);border-radius:var(--radius)}.bubble{min-height:5rem;padding:.55rem .4rem;border:1px solid #b7cabe;border-radius:1rem;background:white;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;cursor:pointer;color:var(--ink);font-weight:700;font-size:.8rem;text-align:center;overflow-wrap:anywhere}.bubble:hover,.bubble[aria-pressed=true]{border-color:var(--green);box-shadow:0 5px 14px #15382c20}.bubble img{width:auto;max-width:90px;height:28px;object-fit:contain;display:block}.bubble .logo-fallback{display:none;color:var(--muted);font-size:.72rem}.bubble img.broken{display:none}.bubble img.broken+.logo-fallback{display:block}.system-detail{min-height:15rem}.system-detail h3{font-size:1.5rem}.system-detail .kicker{margin-bottom:.5rem}.system-detail p:last-child{margin-top:.5rem;color:var(--muted)}
+.tool-cloud{display:flex;flex-wrap:wrap;gap:.7rem;align-content:flex-start;margin-top:1rem;padding:1.2rem;min-height:13rem;background:var(--deep);border:1px solid #34574b;border-radius:var(--radius)}.tool-chip{display:inline-flex;align-items:center;gap:.55rem;min-height:3rem;padding:.5rem .8rem;border:1px solid #315247;border-radius:999px;background:#17382f;color:#f3f8ee;text-decoration:none;font-size:.86rem;font-weight:700;transition:transform .16s,border-color .16s}.tool-chip:hover{transform:translateY(-3px);border-color:var(--lime)}.tool-chip img{width:1.5rem;height:1.5rem;object-fit:contain;display:block}.tool-chip .logo-fallback{display:none;font-size:.75rem;color:#f3f8ee}.tool-chip img.broken{display:none}.tool-chip img.broken+.logo-fallback{display:inline}
+.timeline{display:grid;grid-template-columns:.75fr 2fr;gap:1.2rem;margin-top:1.3rem}.timeline section{padding-left:1rem;border-left:2px solid #a3c1b2}.timeline h3{font-size:1.35rem}.timeline p,.timeline li{color:var(--muted)}.timeline ul{padding-left:1.2rem;margin:.6rem 0}.credentials{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}.credentials ul{padding-left:1.15rem;color:var(--muted)}.credentials li+li{margin-top:.35rem}
+.contact{margin:3rem 0;padding:clamp(1.6rem,5vw,3rem);border-radius:var(--radius);background:var(--dark);color:white;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:1rem}.contact h2{margin-top:.35rem}.contact p:not(.kicker){margin-top:.5rem;color:#d4e2d8}.contact .actions{justify-content:flex-end}footer{border-top:1px solid var(--line);padding:1rem 0;color:var(--muted);font-size:.88rem}
 [hidden]{display:none!important}
-
-.tool-filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:1rem}
-.tool-filter{background:white;color:var(--ink);border:1px solid var(--line);border-radius:100px;padding:.43rem .85rem;min-height:44px;cursor:pointer;font-size:.86rem;font-weight:650}
-.tool-filter[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:white}
-.tool-cloud{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin-top:1.25rem;padding:1.2rem;background:var(--deep);border:1px solid #34574b;border-radius:var(--radius);min-height:13rem;overflow:hidden}
-.tool-chip{display:inline-flex;align-items:center;gap:.55rem;padding:.58rem .82rem;border:1px solid #34574b;border-radius:100px;background:#142e27;color:#eef6ec;text-decoration:none;font-size:.88rem;font-weight:650;transform:translate(var(--shift-x,0px),var(--shift-y,0px));transition:transform .2s ease,background .2s ease,border-color .2s ease;will-change:transform}
-.tool-chip:hover{background:#1b4035;border-color:#a5c293;color:white;transform:translate(var(--shift-x,0px),calc(var(--shift-y,0px) - 3px)) scale(1.04)}
-.tool-icon{width:1.35rem;height:1.35rem;display:grid;place-items:center;flex:none}
-.tool-icon img{width:100%;height:100%;object-fit:contain}
-.tool-icon span{font-size:.72rem;font-weight:800;color:var(--lime)}
-
-.feature{margin-top:1.55rem;background:white;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.feature-top{padding:1.45rem}
-.feature h3{font-size:clamp(1.55rem,3vw,2.2rem);margin-top:.3rem}
-.feature-top p:last-child{color:var(--muted);margin-top:.5rem;max-width:75ch}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);background:var(--soft);border-top:1px solid var(--line)}
-.steps div{padding:1rem 1.2rem}
-.steps div+div{border-left:1px solid var(--line)}
-.steps dt{font-weight:760}
-.steps dd{color:var(--muted);font-size:.9rem;margin-top:.25rem}
-.demo{padding:1.2rem 1.45rem 1.45rem;border-top:1px solid var(--line)}
-.demo summary,.case summary{cursor:pointer;font-weight:750}
-.demo summary:focus-visible,.case summary:focus-visible{border-radius:.15rem}
-.demo p{margin:.5rem 0;color:var(--muted)}
-.demo table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:.6rem}
-.demo th,.demo td{border-bottom:1px solid var(--line);padding:.5rem;text-align:left;vertical-align:top}
-.demo th{background:var(--soft)}
-.demo label{display:inline-flex;align-items:center;gap:.5rem;font-weight:650;cursor:pointer}
-.demo input{accent-color:var(--green);width:1.05rem;height:1.05rem}
-.demo input:focus-visible{outline:2px solid #d08b32}
-.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1rem;align-items:start}
-.case{padding:1rem 1.15rem;background:white;border:1px solid var(--line);border-radius:.8rem}
-.case p{margin:.55rem 0;color:var(--muted)}
-.case dt{font-weight:750;margin-top:.55rem}
-.case dd{color:var(--muted)}
-
-.timeline{margin-top:1.45rem;display:grid;grid-template-columns:.75fr 2fr;gap:1.4rem}
-.timeline section{padding:.2rem 0 .35rem 1.1rem;border-left:2px solid #a3c1b2}
-.timeline h3{font-size:1.4rem}
-.timeline p{color:var(--muted);margin-top:.45rem}
-.timeline ul{margin:.65rem 0 0;padding-left:1.1rem;color:var(--muted)}
-.credentials{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.2rem}
-.credentials ul{margin:.65rem 0 0;padding-left:1.1rem;color:var(--muted)}
-.credentials li+li{margin-top:.4rem}
-
-.contact-panel{margin-block:clamp(2.2rem,6vw,4rem);padding:clamp(1.7rem,5vw,3rem);border-radius:var(--radius);background:var(--dark);color:#f6fbf4;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:1.3rem}
-.contact-panel h2{margin-top:.4rem;font-size:clamp(2rem,5vw,3rem)}
-.contact-panel p:not(.kicker){margin-top:.55rem;color:#d4e2d8}
-.contact-panel .actions{justify-content:flex-end;margin-top:0}
-.contact-panel a{overflow-wrap:anywhere;text-align:center}
-footer{border-top:1px solid var(--line);padding:1rem 0;color:var(--muted);font-size:.88rem}
-
-@media(max-width:780px){
-  .hero-grid,.system-layout,.contact-panel{grid-template-columns:1fr}
-  .hero h1{max-width:15ch}
-  .grid{grid-template-columns:1fr}
-  .contact-panel .actions{justify-content:flex-start}
-  .system-detail{min-height:0}
-}
-@media(max-width:560px){
-  html{scroll-padding-top:1rem}
-  .site-header{position:static}
-  .shell{width:min(100% - 2rem,1150px)}
-  .site-nav{align-items:flex-start;flex-direction:column;justify-content:center;gap:.55rem;padding-block:.75rem}
-  .nav-links{gap:.8rem;flex-wrap:wrap}
-  .nav-links .contact-link{padding:0;border:none}
-  .hero-grid{padding-block:2.8rem;gap:1.8rem}
-  .stats dd{font-size:.76rem;line-height:1.35}
-  .stats dt{font-size:1rem}
-  .stats>div{padding:.75rem .5rem}
-  .stats>div:first-child{padding-left:0}
-  .bubble-zone{gap:.45rem;padding:.6rem}
-  .bubble{border-radius:.85rem;font-size:.74rem}
-  .tool-cloud{gap:.55rem;padding:.8rem}
-  .tool-chip{font-size:.8rem;padding:.5rem .68rem}
-  .steps,.case-grid,.timeline,.credentials{grid-template-columns:1fr}
-  .steps div+div{border-left:0;border-top:1px solid var(--line)}
-  .timeline{gap:.65rem}
-  .demo th,.demo td{padding:.38rem .16rem}
-  .demo table{font-size:.8rem}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .bubble,.tool-chip{transition:none;will-change:auto}
-  .bubble:hover,.tool-chip:hover{transform:none}
-}
-.hero h1{max-width:none;font-size:clamp(2.35rem,5vw,4.4rem);text-wrap:balance}
-.hero h1 em{font-style:normal}
+@media(max-width:780px){.hero-grid,.system-layout,.contact{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.contact .actions{justify-content:flex-start}}
+@media(max-width:560px){.shell{width:min(100% - 1.5rem,1150px)}.site-header{position:static}.site-nav{align-items:flex-start;flex-direction:column;padding:.7rem 0}.nav-links{gap:.8rem}.stats dt{font-size:1rem}.stats dd{font-size:.75rem}.stats div{padding:.75rem .5rem}.bubble-zone{grid-template-columns:repeat(2,minmax(0,1fr));padding:.6rem}.steps,.case-grid,.timeline,.credentials{grid-template-columns:1fr}.steps div+div{border-left:0;border-top:1px solid var(--line)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tool-chip{transition:none}}
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <nav class="site-nav shell" aria-label="Main navigation">
-    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">SL</span>Sanjay L</a>
-    <div class="nav-links"><a href="#work">Case studies</a><a href="#systems">Systems</a><a href="#tools">Tools</a><a href="#experience">Experience</a><a class="contact-link" href="#contact">Contact</a></div>
-  </nav>
-</header>
+<header class="site-header"><nav class="site-nav shell" aria-label="Main navigation">
+<a class="brand" href="#top"><span class="brand-mark">SL</span>Sanjay L</a>
+<div class="nav-links"><a href="#work">Case studies</a><a href="#systems">Systems</a><a href="#tools">Tools</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</nav></header>
 <main id="main">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-grid shell">
-      <div>
-        <p class="kicker">Internal &amp; IT Auditor · Bengaluru, India</p>
-        <h1 id="hero-title">I audit the technology behind <em>financial reporting.</em></h1>
-        <p class="hero-copy">I test how technology controls work in practice, from who can access financial systems to how changes are approved and how data moves between applications.</p>
-        <div class="actions"><a class="button" href="#work">Explore my work</a><a class="button secondary" href="#contact">Get in touch</a></div>
-      </div>
-      <aside class="board" aria-labelledby="approach-title">
-        <h2 id="approach-title">From control design to evidence-backed conclusions</h2>
-        <ol class="method">
-          <li><b aria-hidden="true">01</b><div><strong>Understand the control and its risk</strong><p>Use the walkthrough and RCM to understand what the control is meant to prevent, how often it runs, and what evidence should show it worked.</p></div></li>
-          <li><b aria-hidden="true">02</b><div><strong>Test the evidence against the control</strong><p>Validate the population’s completeness and accuracy, select samples, and compare the evidence with the control’s requirements.</p></div></li>
-          <li><b aria-hidden="true">03</b><div><strong>Resolve exceptions and confirm remediation</strong><p>Discuss discrepancies with control owners, document the testing conclusion, and retest fresh samples after remediation.</p></div></li>
-        </ol>
-      </aside>
-    </div>
-  </section>
-  <div class="stats-wrap">
-    <dl class="shell stats"><div><dt>2 annual cycles</dt><dd>SOX testing</dd></div><div><dt>4-person team</dt><dd>Testing coordination</dd></div><div><dt>10+ assignments</dt><dd>Beyond SOX</dd></div></dl>
-  </div>
-  <div class="shell">
-    <section class="section" aria-labelledby="capabilities-title">
-      <p class="kicker">Audit capabilities</p><h2 id="capabilities-title">What I test</h2>
-      <div class="grid">
-        <article class="card"><h3>IT general controls</h3><p>Logical access, production change approvals, deployment permissions, scheduled jobs, backups and go-live controls. My testing spans design, interim, roll-forward and year-end procedures.</p></article>
-        <article class="card"><h3>Application controls</h3><p>Tested an automated commission interface through source-to-target field comparisons. Reperformed workpaper procedures covering approval routing, invoice matching, posting restrictions and automated calculations.</p></article>
-        <article class="card"><h3>Assurance &amp; remediation</h3><p>Review cross-system segregation of duties and compensating controls, prepare SOC 1 Type 2 review workpapers, and retest controls after remediation.</p></article>
-      </div>
-    </section>
-    <section class="section" id="work" aria-labelledby="work-title">
-      <p class="kicker">Selected work</p><h2 id="work-title">Audit case studies</h2>
-      <p class="intro">Examples from my testing and analytics work. Client details and underlying records are anonymized.</p>
-      <article class="feature">
-        <div class="feature-top"><p class="kicker">Logical access · Excel</p><h3>Employee offboarding test automation</h3><p>I helped build Excel reconciliation logic that flags late access removals and identifies accounts that need separate checks when users can sign in outside single sign-on.</p></div>
-        <dl class="steps"><div><dt>Define the population</dt><dd>Filter HR termination records to the audit period and apply the applicable removal deadline.</dd></div><div><dt>Check SSO deactivation</dt><dd>Match termination dates to deactivations and flag removals outside the policy window.</dd></div><div><dt>Review direct access</dt><dd>Identify break-glass and local accounts for separate testing using application access evidence.</dd></div></dl>
-        <details class="demo">
-          <summary>Try the offboarding check with sample data</summary>
-          <p>Illustrative records only. This demo shows how a reviewer can isolate cases that need separate attention.</p>
-          <label><input id="flag-filter" type="checkbox"> Show flagged cases only</label>
-          <table aria-label="Synthetic offboarding results">
-            <thead><tr><th scope="col">Record</th><th scope="col">Evidence</th><th scope="col">Result</th></tr></thead>
-            <tbody>
-              <tr data-flag="false"><td>Demo A</td><td>SSO disabled within policy</td><td>On time</td></tr>
-              <tr data-flag="true"><td>Demo B</td><td>SSO disabled after deadline</td><td>Late removal</td></tr>
-              <tr data-flag="true"><td>Demo C</td><td>Local sign-in remains listed</td><td>Separate test</td></tr>
-              <tr data-flag="true"><td>Demo D</td><td>Break-glass role in prior snapshot</td><td>Separate test</td></tr>
-            </tbody>
-          </table>
-          <p id="demo-status" role="status">4 illustrative records shown.</p>
-        </details>
-      </article>
-      <div class="case-grid">
-        <details class="case"><summary>Access provisioning remediation</summary><dl><dt>Finding</dt><dd>Access had been granted before approval.</dd><dt>Action</dt><dd>Raised the deviation with the control owner and selected fresh samples to retest the approval sequence after remediation.</dd></dl></details>
-        <details class="case"><summary>Financial data migration</summary><dl><dt>Test</dt><dd>Reconciled open purchase orders across source and target systems.</dd><dt>Outcome</dt><dd>Traced the apparent mismatch to a documentation error and confirmed the migration with the control owner.</dd></dl></details>
-        <details class="case"><summary>Cross-system segregation of duties</summary><dl><dt>Test</dt><dd>Reviewed full-population analysis for combinations of permissions that created conflicts across applications.</dd><dt>Outcome</dt><dd>Flagged gaps in conflict-rule mapping and assessed compensating controls.</dd></dl></details>
-        <details class="case"><summary>AI-assisted change testing</summary><dl><dt>Approach</dt><dd>Used Midship AI within Optro to draft selected change-testing workpapers.</dd><dt>Review</dt><dd>Independently checked flagged deviations against approval, testing and deployment evidence.</dd></dl></details>
-        <details class="case"><summary>Manufacturing inventory analytics</summary><dl><dt>Analysis</dt><dd>Used FIFO analysis to compare raw-material stock with upcoming production needs.</dd><dt>Outcome</dt><dd>Flagged repeat purchases made despite sufficient stock and estimated the interest forgone on funds tied up in inventory.</dd></dl></details>
-        <details class="case"><summary>Automotive dealer compliance</summary><dl><dt>Engagement</dt><dd>Conducted an on-site audit for a major automotive client in Indore.</dd><dt>Contribution</dt><dd>Helped automate checks that flagged discounts outside the agreed dealer limits.</dd></dl></details>
-      </div>
-    </section>
-    <section class="section" id="systems" aria-labelledby="systems-title">
-      <p class="kicker">Application exposure</p><h2 id="systems-title">Systems in my audit work</h2>
-      <p class="intro">Select an application to see how it relates to my testing. This section reflects my work with audit evidence, configurations and reports.</p>
-      <div class="tab-row" aria-label="Filter systems">
-        <button class="filter" data-filter="all" aria-pressed="true" type="button">All systems</button>
-        <button class="filter" data-filter="access" aria-pressed="false" type="button">Identity &amp; HR</button>
-        <button class="filter" data-filter="finance" aria-pressed="false" type="button">Finance &amp; revenue</button>
-        <button class="filter" data-filter="technology" aria-pressed="false" type="button">Engineering &amp; cloud</button>
-      </div>
-      <div class="system-layout">
-        <div class="bubble-zone" aria-label="Applications">
-          <button class="bubble" data-system="gitlab" data-group="technology" aria-pressed="false" type="button"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/GitLab_logo_%282%29.svg" alt="" loading="lazy"><span class="bubble-name">GitLab</span></button>
-          <button class="bubble" data-system="salesforce" data-group="finance" aria-pressed="false" type="button"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Salesforce.com_logo.svg" alt="" loading="lazy"><span class="bubble-name">Salesforce</span></button>
-          <button class="bubble" data-system="xactly" data-group="finance" aria-pressed="false" type="button"><img src="https://assets.xactlycorp.com/transform/d93287b4-6b45-42f7-9914-81f6a8561e4e/logo-xactly?format=webp&amp;io=transform%3Afill%2Cwidth%3A1200&amp;quality=95" alt="" loading="lazy"><span class="bubble-name">Xactly Incent</span></button>
-          <button class="bubble" data-system="adp" data-group="access" aria-pressed="false" type="button"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Automatic-Data-Processing-Logo.svg" alt="" loading="lazy"><span class="bubble-name">ADP</span></button>
-          <button class="bubble" data-system="okta" data-group="access" aria-pressed="true" type="button"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Okta_logo.svg" alt="" loading="lazy"><span class="bubble-name">Okta</span></button>
-          <button class="bubble" data-system="workday" data-group="access" aria-pressed="false" type="button"><img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Workday_2024_logo.svg" alt="" loading="lazy"><span class="bubble-name">Workday</span></button>
-          <button class="bubble" data-system="netsuite" data-group="finance" aria-pressed="false" type="button"><img src="https://upload.wikimedia.org/wikipedia/commons/1/17/2024_NetSuite_logo.png" alt="" loading="lazy"><span class="bubble-name">NetSuite</span></button>
-          <button class="bubble" data-system="coupa" data-group="finance" aria-pressed="false" type="button"><img src="https://companieslogo.com/img/orig/COUP_BIG-615c6aaa.svg" alt="" loading="lazy"><span class="bubble-name">Coupa</span></button>
-          <button class="bubble" data-system="zuora" data-group="finance" aria-pressed="false" type="button"><img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Zuora_logo_navy.svg" alt="" loading="lazy"><span class="bubble-name">Zuora</span></button>
-          <button class="bubble" data-system="aws" data-group="technology" aria-pressed="false" type="button"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="" loading="lazy"><span class="bubble-name">AWS</span></button>
-        </div>
-        <article class="card system-detail" aria-live="polite" aria-atomic="true">
-          <p class="kicker" id="system-category">Identity &amp; HR</p>
-          <h3 id="system-name">Okta</h3>
-          <p id="system-description">Reviewed single sign-on configurations and deactivation evidence in access and offboarding testing. Distinguished SSO-covered access from roles that required separate review.</p>
-        </article>
-      </div>
-      <noscript><p class="intro">Enable JavaScript to filter the systems and read individual testing examples.</p></noscript>
-    </section>
-
-    <section class="section" id="tools" aria-labelledby="tools-title">
-      <p class="kicker">Digital toolkit</p>
-      <h2 id="tools-title">Tools I work with</h2>
-      <p class="intro">A hands-on toolkit for audit testing, data analysis, collaboration and creating practical work.</p>
-      <div class="tool-filters" role="group" aria-label="Filter tools">
-        <button class="tool-filter" data-tool-filter="all" aria-pressed="true" type="button">All tools</button>
-        <button class="tool-filter" data-tool-filter="audit" aria-pressed="false" type="button">Audit &amp; GRC</button>
-        <button class="tool-filter" data-tool-filter="data" aria-pressed="false" type="button">Data &amp; analytics</button>
-        <button class="tool-filter" data-tool-filter="productivity" aria-pressed="false" type="button">Productivity</button>
-        <button class="tool-filter" data-tool-filter="communication" aria-pressed="false" type="button">Communication</button>
-        <button class="tool-filter" data-tool-filter="ai" aria-pressed="false" type="button">AI &amp; creative</button>
-        <button class="tool-filter" data-tool-filter="portfolio" aria-pressed="false" type="button">Portfolio</button>
-      </div>
-      <div class="tool-cloud" id="tool-cloud" aria-label="Tools and applications"></div>
-    </section>
-
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <p class="kicker">Career background</p><h2 id="experience-title">Experience &amp; credentials</h2>
-      <div class="timeline">
-        <p><strong>August 2024 – Present</strong><br>Bengaluru, India</p>
-        <section aria-labelledby="role-title">
-          <h3 id="role-title">Internal &amp; IT Auditor · TSMT</h3>
-          <p>I started in operational internal audit and moved into SOX testing for a global software company. I continue to test controls directly while coordinating testing and peer reviews.</p>
-          <ul><li>Allocate controls, guide testers and track open evidence queries and deviations with control owners.</li><li>Review third-party assurance evidence, including SOC 1 Type 2 reports, bridge letters and complementary user entity controls.</li><li>Supported business process controls across procure-to-pay, order-to-cash and treasury. Other work includes forensic audit, due diligence, inventory analytics and dealer compliance.</li></ul>
-        </section>
-      </div>
-      <div class="credentials">
-        <article class="card"><h3>Education</h3><ul><li>MBA, General Management · St. Joseph’s MBA Twinning Program (2023–2025)</li><li>B.Com, Accounting and Finance · St. Joseph’s Evening College (Autonomous) (2020–2023)</li></ul></article>
-        <article class="card"><h3>Certifications &amp; courses</h3><ul><li>Sarbanes-Oxley (SOX) General and Application Controls · Udemy, 2025</li><li>Google Data Analytics Professional Certificate · Google, 2026</li><li>Power BI – Business Intelligence for Beginners to Advance · Udemy, 2026</li></ul></article>
-      </div>
-    </section>
-    <section class="contact-panel" id="contact" aria-labelledby="contact-title">
-      <div><p class="kicker">Contact</p><h2 id="contact-title">Let’s connect</h2><p>Open to IT audit, SOX ITGC and ITAC opportunities in Bengaluru and hybrid roles.</p></div>
-      <div class="actions"><a class="button" href="mailto:lsanjay2903@gmail.com">lsanjay2903@gmail.com</a><a class="button secondary" href="https://www.linkedin.com/in/sanjay-l-317214281">LinkedIn</a></div>
-    </section>
-  </div>
-</main>
-<footer><div class="shell">Sanjay L · Bengaluru, India</div></footer>
+<section class="hero"><div class="hero-grid shell"><div>
+<p class="kicker">Internal &amp; IT Auditor · Bengaluru, India</p>
+<h1>I audit the technology behind <em>financial reporting.</em></h1>
+<p class="hero-copy">I test how technology controls work in practice, from who can access financial systems to how changes are approved and how data moves between applications.</p>
+<div class="actions"><a class="button" href="#work">Explore my work</a><a class="button secondary" href="#contact">Get in touch</a></div>
+</div><aside class="board"><h2>How I test a control</h2><ol class="method">
+<li><b>01</b><div><strong>Understand the design</strong><p>Review the walkthrough, control frequency and risk and control matrix.</p></div></li>
+<li><b>02</b><div><strong>Validate the evidence</strong><p>Check source reports, filters, record counts and sampled fields.</p></div></li>
+<li><b>03</b><div><strong>Follow through on exceptions</strong><p>Investigate discrepancies, document findings and retest after remediation.</p></div></li>
+</ol></aside></div></section>
+<div class="shell"><dl class="stats"><div><dt>2 annual cycles</dt><dd>SOX testing</dd></div><div><dt>4-person team</dt><dd>Testing coordination</dd></div><div><dt>10+ assignments</dt><dd>Beyond SOX</dd></div></dl>
+<section class="section"><p class="kicker">Audit capabilities</p><h2>What I test</h2><div class="grid">
+<article class="card"><h3>IT general controls</h3><p>Logical access, production change approvals, deployment permissions, scheduled jobs, backups and go-live controls across design, interim, roll-forward and year-end procedures.</p></article>
+<article class="card"><h3>Application controls</h3><p>Tested an automated commission interface through source-to-target field comparisons. Reperformed workpaper procedures covering approval routing, invoice matching, posting restrictions and automated calculations.</p></article>
+<article class="card"><h3>Assurance &amp; remediation</h3><p>Reviewed cross-system segregation of duties and compensating controls, prepared SOC 1 Type 2 review workpapers, and retested controls after remediation.</p></article>
+</div></section>
+<section class="section" id="work"><p class="kicker">Selected work</p><h2>Audit case studies</h2><p class="intro">Examples from my testing and analytics work. Client details and underlying records are anonymized.</p>
+<article class="feature"><div class="feature-top"><p class="kicker">Logical access · Excel</p><h3>Employee offboarding test automation</h3><p>I helped build Excel reconciliation logic that flags late access removals and identifies accounts that need separate checks when users can sign in outside single sign-on.</p></div>
+<dl class="steps"><div><dt>Define the population</dt><dd>Filter HR termination records to the audit period and apply the applicable removal deadline.</dd></div><div><dt>Check SSO deactivation</dt><dd>Match termination dates to deactivations and flag removals outside the policy window.</dd></div><div><dt>Review direct access</dt><dd>Identify break-glass and local accounts for separate testing using application access evidence.</dd></div></dl>
+<details class="demo"><summary>Try the offboarding check with sample data</summary><p>Illustrative records only.</p><label><input id="flag-filter" type="checkbox"> Show flagged cases only</label>
+<table><thead><tr><th>Record</th><th>Evidence</th><th>Result</th></tr></thead><tbody>
+<tr data-flag="false"><td>Demo A</td><td>SSO disabled within policy</td><td>On time</td></tr>
+<tr data-flag="true"><td>Demo B</td><td>SSO disabled after deadline</td><td>Late removal</td></tr>
+<tr data-flag="true"><td>Demo C</td><td>Local sign-in remains listed</td><td>Separate test</td></tr>
+<tr data-flag="true"><td>Demo D</td><td>Break-glass role in prior snapshot</td><td>Separate test</td></tr>
+</tbody></table><p id="demo-status" role="status">4 illustrative records shown.</p></details></article>
+<div class="case-grid">
+<details class="case"><summary>Access provisioning remediation</summary><dl><dt>Finding</dt><dd>Access had been granted before approval.</dd><dt>Action</dt><dd>Raised the deviation and selected fresh samples to retest the approval sequence after remediation.</dd></dl></details>
+<details class="case"><summary>Financial data migration</summary><dl><dt>Test</dt><dd>Reconciled open purchase orders across source and target systems.</dd><dt>Outcome</dt><dd>Traced the apparent mismatch to a documentation error and confirmed the migration with the control owner.</dd></dl></details>
+<details class="case"><summary>Cross-system segregation of duties</summary><dl><dt>Test</dt><dd>Reviewed full-population analysis for combinations of permissions that created conflicts across applications.</dd><dt>Outcome</dt><dd>Flagged gaps in conflict-rule mapping and assessed compensating controls.</dd></dl></details>
+<details class="case"><summary>AI-assisted change testing</summary><dl><dt>Approach</dt><dd>Used Midship AI within Optro to draft selected change-testing workpapers.</dd><dt>Review</dt><dd>Checked flagged deviations against approval, testing and deployment evidence.</dd></dl></details>
+<details class="case"><summary>Manufacturing inventory analytics</summary><dl><dt>Analysis</dt><dd>Compared raw-material stock with upcoming production needs using FIFO analysis.</dd><dt>Outcome</dt><dd>Flagged repeat purchases despite sufficient stock and estimated the interest forgone on funds tied up in inventory.</dd></dl></details>
+<details class="case"><summary>Automotive dealer compliance</summary><dl><dt>Engagement</dt><dd>Conducted an on-site audit for a major automotive client in Indore.</dd><dt>Contribution</dt><dd>Helped automate checks that flagged discounts outside agreed dealer limits.</dd></dl></details>
+</div></section>
+<section class="section" id="systems"><p class="kicker">Application exposure</p><h2>Systems in my audit work</h2><p class="intro">Applications and services referenced in my SOX control testing. Select a system for context or filter by area.</p>
+<div class="filters" aria-label="Filter systems"><button class="filter" data-filter="all" aria-pressed="true">All systems</button><button class="filter" data-filter="access" aria-pressed="false">Identity &amp; HR</button><button class="filter" data-filter="finance" aria-pressed="false">Finance &amp; revenue</button><button class="filter" data-filter="technology" aria-pressed="false">Engineering &amp; cloud</button></div>
+<div class="system-layout"><div class="bubble-zone" id="system-list" aria-label="Applications and services"></div><article class="card system-detail" aria-live="polite"><p class="kicker" id="system-category">Identity &amp; HR</p><h3 id="system-name">Okta</h3><p id="system-description">Reviewed single sign-on configurations and deactivation evidence in access testing.</p></article></div>
+<p class="intro"><strong>Tools I use directly:</strong> Optro, Midship AI, Advanced Excel, Power Query, Power BI and Tableau. SAP HANA exposure includes report extraction.</p></section>
+<section class="section" id="tools"><p class="kicker">Digital toolkit</p><h2>Tools I work with</h2><p class="intro">All tools appear by default. Select a category to filter the collection.</p>
+<div class="filters" aria-label="Filter tools"><button class="filter" data-tool-filter="all" aria-pressed="true">All tools</button><button class="filter" data-tool-filter="audit">Audit &amp; GRC</button><button class="filter" data-tool-filter="data">Data &amp; analytics</button><button class="filter" data-tool-filter="productivity">Productivity</button><button class="filter" data-tool-filter="communication">Communication</button><button class="filter" data-tool-filter="ai">AI &amp; creative</button><button class="filter" data-tool-filter="portfolio">Portfolio</button></div>
+<div class="tool-cloud" id="tool-list" aria-label="Tools and applications"></div><p class="intro">Midship AI is shown within Optro because it does not have a separate public-facing product mark.</p></section>
+<section class="section" id="experience"><p class="kicker">Career background</p><h2>Experience &amp; credentials</h2><div class="timeline">
+<p><strong>August 2024 – Present</strong><br>Bengaluru, India</p><section><h3>Internal &amp; IT Auditor · TSMT</h3><p>I started in operational internal audit and moved into SOX testing for a global software company. I continue to test controls directly while coordinating testing and peer reviews.</p>
+<ul><li>Allocate controls, guide testers and track evidence queries and deviations with control owners.</li><li>Review third-party assurance evidence, including SOC 1 Type 2 reports, bridge letters and complementary user entity controls.</li><li>Supported business process controls across procure-to-pay, order-to-cash and treasury; other work includes forensic audit, due diligence, inventory analytics and dealer compliance.</li></ul></section></div>
+<div class="credentials"><article class="card"><h3>Education</h3><ul><li>MBA, General Management — St. Joseph’s MBA Twinning Program (2023–2025)</li><li>B.Com., Accounting and Finance — St. Joseph’s Evening College (Autonomous) (2020–2023)</li></ul></article>
+<article class="card"><h3>Certifications &amp; courses</h3><ul><li>Sarbanes-Oxley (SOX) General and Application Controls — Udemy, 2025</li><li>Google Data Analytics Professional Certificate — Google, 2026</li><li>Power BI – Business Intelligence for Beginners to Advance — Udemy, 2026</li></ul></article></div></section>
+<section class="contact" id="contact"><div><p class="kicker">Contact</p><h2>Let’s connect</h2><p>Open to IT audit, SOX ITGC and ITAC opportunities in Bengaluru and hybrid roles.</p></div><div class="actions"><a class="button" href="mailto:lsanjay2903@gmail.com">Email</a><a class="button secondary" href="https://www.linkedin.com/in/sanjay-l-317214281">LinkedIn</a></div></section>
+</div></main><footer class="shell">Sanjay L · Bengaluru, India</footer>
 <script>
-const systems = {
-  gitlab: ['GitLab', 'Engineering & cloud', 'Reviewed change-management evidence, including merge requests, peer approvals and audit-event logs supporting production changes.'],
-  salesforce: ['Salesforce', 'Finance & revenue', 'Inspected the source configuration and selected compensation fields for an automated commissions interface, then traced those fields to the receiving application.'],
-  xactly: ['Xactly Incent', 'Finance & revenue', 'Compared selected fields received from Salesforce against the expected mapping for commission earnings groups.'],
-  adp: ['ADP', 'Identity & HR', 'Reviewed access and segregation-of-duties evidence in a payroll environment, including how roles mapped to the approved conflict rules.'],
-  okta: ['Okta', 'Identity & HR', 'Reviewed single sign-on configurations and deactivation evidence in access and offboarding testing. Distinguished SSO-covered access from roles that required separate review.'],
-  workday: ['Workday', 'Identity & HR', 'Used HR termination data as an input to offboarding reconciliations and reviewed the workpaper procedure for automated salary-change approvals.'],
-  netsuite: ['NetSuite', 'Finance & revenue', 'Reviewed evidence covering ERP access and reperformed workpaper checks for journal posting restrictions and invoice transfers.'],
-  coupa: ['Coupa', 'Finance & revenue', 'Reviewed procurement control evidence and reperformed workpaper procedures for approval routing, invoice matching and tolerance exceptions.'],
-  zuora: ['Zuora', 'Finance & revenue', 'Reviewed workpaper evidence for billing interfaces, quote transfers and subscription data.'],
-  aws: ['AWS', 'Engineering & cloud', 'Reviewed cloud-related control evidence in the scope of IT general controls testing.']
-};
-const systemButtons = [...document.querySelectorAll('[data-system]')];
-const filterButtons = [...document.querySelectorAll('[data-filter]')];
-const fields = ['system-name', 'system-category', 'system-description'].map(id => document.getElementById(id));
-
-function selectSystem(button) {
-  systemButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-  systems[button.dataset.system].forEach((value, i) => {
-    fields[i].textContent = value;
-  });
-}
-
-systemButtons.forEach(button => {
-  button.addEventListener('click', () => selectSystem(button));
-  const logo = button.querySelector('img');
-  const hideBroken = () => logo.classList.add('broken');
-  logo.addEventListener('error', hideBroken);
-  if (logo.complete && !logo.naturalWidth) hideBroken();
-});
-
-filterButtons.forEach(button => button.addEventListener('click', () => {
-  filterButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-  systemButtons.forEach(item => {
-    item.hidden = button.dataset.filter !== 'all' && item.dataset.group !== button.dataset.filter;
-  });
-  const visible = systemButtons.filter(item => !item.hidden);
-  if (!visible.some(item => item.getAttribute('aria-pressed') === 'true')) selectSystem(visible[0]);
-}));
-
-const demo = document.getElementById('flag-filter');
-const demoRows = [...document.querySelectorAll('[data-flag]')];
-demo.addEventListener('change', () => {
-  demoRows.forEach(row => {
-    row.hidden = demo.checked && row.dataset.flag === 'false';
-  });
-  const shown = demoRows.filter(row => !row.hidden).length;
-  document.getElementById('demo-status').textContent =
-    shown + (demo.checked ? ' flagged records shown.' : ' illustrative records shown.');
-});
-
-const toolCatalog = [
-  {name:"Optro",category:"audit",icon:"optro",color:"B8D98A",mark:"O",url:"https://optro.ai/"},
-  {name:"Midship AI",category:"audit",icon:"optro",color:"B8D98A",mark:"M",url:"https://optro.ai/"},
-  {name:"SAP HANA",category:"audit",icon:"sap",color:"0FA6A6",mark:"SAP",url:"https://www.sap.com/products/technology-platform/hana.html"},
-  {name:"Advanced Excel",category:"data",icon:"microsoftexcel",color:"217346",mark:"X",url:"https://www.microsoft.com/microsoft-365/excel"},
-  {name:"Power Query",category:"data",icon:"microsoft",color:"D9E7DE",mark:"PQ",url:"https://www.microsoft.com/en-us/power-platform/products/power-query"},
-  {name:"Power BI",category:"data",icon:"powerbi",color:"F2C811",mark:"BI",url:"https://powerbi.microsoft.com/"},
-  {name:"Tableau",category:"data",icon:"tableau",color:"E97627",mark:"T",url:"https://www.tableau.com/"},
-  {name:"Google Sheets",category:"data",icon:"googlesheets",color:"34A853",mark:"S",url:"https://sheets.google.com/"},
-  {name:"Google Docs",category:"productivity",icon:"googledocs",color:"4285F4",mark:"D",url:"https://docs.google.com/"},
-  {name:"Google Slides",category:"productivity",icon:"googleslides",color:"F4B400",mark:"S",url:"https://slides.google.com/"},
-  {name:"Gmail",category:"productivity",icon:"gmail",color:"EA4335",mark:"G",url:"https://mail.google.com/"},
-  {name:"Microsoft Word",category:"productivity",icon:"microsoftword",color:"2B579A",mark:"W",url:"https://www.microsoft.com/microsoft-365/word"},
-  {name:"PowerPoint",category:"productivity",icon:"microsoftpowerpoint",color:"D24726",mark:"P",url:"https://www.microsoft.com/microsoft-365/powerpoint"},
-  {name:"Outlook",category:"productivity",icon:"microsoftoutlook",color:"0078D4",mark:"O",url:"https://outlook.office.com/"},
-  {name:"Slack",category:"communication",icon:"slack",color:"E01E5A",mark:"S",url:"https://slack.com/"},
-  {name:"Zoom",category:"communication",icon:"zoom",color:"2D8CFF",mark:"Z",url:"https://zoom.us/"},
-  {name:"Microsoft Teams",category:"communication",icon:"microsoftteams",color:"6264A7",mark:"T",url:"https://teams.microsoft.com/"},
-  {name:"Canva",category:"ai",icon:"canva",color:"00C4CC",mark:"C",url:"https://www.canva.com/"},
-  {name:"Gamma",category:"ai",icon:"gamma",color:"D9B8FF",mark:"G",url:"https://gamma.app/"},
-  {name:"Gemini",category:"ai",icon:"googlegemini",color:"8E75B2",mark:"G",url:"https://gemini.google.com/"},
-  {name:"Copilot",category:"ai",icon:"microsoftcopilot",color:"D9B8FF",mark:"C",url:"https://copilot.microsoft.com/"},
-  {name:"ChatGPT",category:"ai",icon:"openai",color:"74AA9C",mark:"AI",url:"https://chatgpt.com/"},
-  {name:"Claude",category:"ai",icon:"claude",color:"D97757",mark:"C",url:"https://claude.ai/"},
-  {name:"NotebookLM",category:"ai",icon:"googlenotebooklm",color:"8E75B2",mark:"N",url:"https://notebooklm.google.com/"},
-  {name:"GitHub",category:"portfolio",icon:"github",color:"F0F6FC",mark:"GH",url:"https://github.com/"}
+const systems=[
+["GitLab","GitLab","technology","https://cdn.simpleicons.org/gitlab/FC6D26","Engineering & cloud","Reviewed production change evidence, approvals and audit events."],
+["GitLab Issues","GitLab Issues","technology","https://cdn.simpleicons.org/gitlab/FC6D26","Engineering & cloud","Application referenced in the in-scope testing inventory."],
+["Salesforce","Salesforce","finance","https://cdn.simpleicons.org/salesforce/00A1E0","Finance & revenue","Reviewed selected source fields for an automated commissions interface."],
+["Xactly Incent","Xactly Incent","finance","https://assets.xactlycorp.com/transform/d93287b4-6b45-42f7-9914-81f6a8561e4e/logo-xactly?format=webp&io=transform%3Afill%2Cwidth%3A500&quality=85","Finance & revenue","Compared selected source-to-target fields for an automated commission interface."],
+["Xactly CEA","Xactly CEA","finance","https://assets.xactlycorp.com/transform/d93287b4-6b45-42f7-9914-81f6a8561e4e/logo-xactly?format=webp&io=transform%3Afill%2Cwidth%3A500&quality=85","Finance & revenue","Application referenced in the in-scope ITGC testing population."],
+["ADP","ADP","access","https://cdn.simpleicons.org/adp/D0271D","Identity & HR","Reviewed access and segregation-of-duties evidence in a payroll environment."],
+["Okta","Okta","access","https://cdn.simpleicons.org/okta/007DC1","Identity & HR","Reviewed SSO configurations and deactivation evidence in access and offboarding testing."],
+["Workday","Workday","access","https://cdn.simpleicons.org/workday/0875E1","Identity & HR","Used HR termination data in offboarding reconciliations."],
+["Zuora Billing","Zuora Billing","finance","https://cdn.simpleicons.org/zuora/2D63ED","Finance & revenue","Application referenced in the in-scope ITGC testing population."],
+["Zuora Revenue","Zuora Revenue","finance","https://cdn.simpleicons.org/zuora/2D63ED","Finance & revenue","Application referenced in the in-scope ITGC testing population."],
+["Customersdot","Customersdot","technology","data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect x=%223%22 y=%223%22 width=%2258%22 height=%2258%22 rx=%2218%22 fill=%22%23206451%22/%3E%3Cpath d=%22M18 22h28M18 32h28M18 42h18%22 stroke=%22%23daf3a8%22 stroke-width=%225%22 stroke-linecap=%22round%22/%3E%3C/svg%3E","Engineering & cloud","Reviewed access-control evidence for the application."],
+["ZIP","ZIP","finance","https://cdn.simpleicons.org/zip/5F45FF","Finance & revenue","Application referenced in the in-scope ITGC testing population."],
+["Clearwater","Clearwater","finance","https://cdn.simpleicons.org/clearwateranalytics/45A49A","Finance & revenue","Application referenced in the in-scope ITGC testing population."],
+["E*Trade","E*Trade","finance","https://cdn.simpleicons.org/etrade/6633CC","Finance & revenue","Application referenced in the in-scope ITGC testing population."],
+["Lumos","Lumos","technology","https://cdn.simpleicons.org/lumos/FFFFFF","Engineering & cloud","Application referenced in the in-scope ITGC testing population."],
+["FloQast","FloQast","finance","https://cdn.simpleicons.org/floqast/00A3E0","Finance & revenue","Application referenced in the in-scope ITGC testing population."],
+["UiPath","UiPath","technology","https://cdn.simpleicons.org/uipath/FA4616","Engineering & cloud","Application referenced in the in-scope ITGC testing population."],
+["NetSuite","NetSuite","finance","https://upload.wikimedia.org/wikipedia/commons/1/17/2024_NetSuite_logo.png","Finance & revenue","Reviewed ERP access evidence and reperformed workpaper checks."],
+["Coupa","Coupa","finance","https://companieslogo.com/img/orig/COUP_BIG-615c6aaa.svg","Finance & revenue","Reviewed procurement control evidence and reperformed approval and invoice-matching procedures."],
+["Teleport CDOT","Teleport CDOT","technology","https://cdn.simpleicons.org/teleport/6347F5","Engineering & cloud","Application referenced in the in-scope ITGC testing population."],
+["Navan","Navan","finance","https://cdn.simpleicons.org/navan/FFFFFF","Finance & revenue","Application referenced in the in-scope ITGC testing population."],
+["AWS","AWS","technology","https://cdn.simpleicons.org/amazonaws/FF9900","Engineering & cloud","Reviewed cloud-related control evidence as part of ITGC testing."],
+["Google Cloud","Google Cloud","technology","https://cdn.simpleicons.org/googlecloud/4285F4","Engineering & cloud","Reviewed cloud-related control evidence as part of ITGC testing."],
+["DIP","DIP","technology","data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%23d9f0a5%22/%3E%3Ctext x=%2232%22 y=%2239%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2219%22 font-weight=%22700%22 fill=%22%2310261f%22%3EDIP%3C/text%3E%3C/svg%3E","Engineering & cloud","Application named in the systems list for this portfolio."],
+["AWS Services","AWS Services","technology","https://cdn.simpleicons.org/amazonaws/FF9900","Engineering & cloud","Reviewed cloud-service identity evidence as part of ITGC testing."],
+["GCPDB","GCPDB","technology","https://cdn.simpleicons.org/googlecloud/4285F4","Engineering & cloud","Reviewed cloud database identity evidence as part of ITGC testing."]
 ];
-
-const toolCloud = document.getElementById("tool-cloud");
-
-toolCatalog.forEach(tool => {
-  const link = document.createElement("a");
-  link.className = "tool-chip";
-  link.href = tool.url;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-  link.dataset.toolCategory = tool.category;
-  link.setAttribute("aria-label", "Open " + tool.name + " website");
-
-  const iconBox = document.createElement("span");
-  iconBox.className = "tool-icon";
-  iconBox.setAttribute("aria-hidden", "true");
-
-  const image = document.createElement("img");
-  image.src = "https://cdn.simpleicons.org/" + tool.icon + "/" + tool.color;
-  image.alt = "";
-  image.loading = "lazy";
-
-  const fallback = document.createElement("span");
-  fallback.textContent = tool.mark;
-  fallback.hidden = true;
-
-  image.onerror = () => {
-    image.hidden = true;
-    fallback.hidden = false;
-  };
-
-  iconBox.append(image, fallback);
-  link.append(iconBox, document.createTextNode(tool.name));
-  toolCloud.append(link);
+const tools=[
+["Optro (formerly AuditBoard)","audit","https://security-logos.goodcode.us/logos/optro/wordmark.svg","https://optro.ai/"],
+["Midship AI","audit","https://security-logos.goodcode.us/logos/optro/wordmark.svg","https://optro.ai/"],
+["SAP HANA","audit","https://cdn.simpleicons.org/sap/0FA6D6","https://www.sap.com/products/technology-platform/hana.html"],
+["Advanced Excel","data","https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-excel.svg","https://www.microsoft.com/microsoft-365/excel"],
+["Power Query","data","data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%23d9f0a5%22/%3E%3Ctext x=%2232%22 y=%2239%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2218%22 font-weight=%22700%22 fill=%22%2310261f%22%3EPQ%3C/text%3E%3C/svg%3E","https://learn.microsoft.com/power-query/"],
+["Power BI","data","https://cdn.simpleicons.org/powerbi/F2C811","https://powerbi.microsoft.com/"],
+["Tableau","data","https://cdn.simpleicons.org/tableau/E97627","https://www.tableau.com/"],
+["Google Sheets","productivity","https://cdn.simpleicons.org/googlesheets/34A853","https://sheets.google.com/"],
+["Google Docs","productivity","https://cdn.simpleicons.org/googledocs/4285F4","https://docs.google.com/"],
+["Google Slides","productivity","https://cdn.simpleicons.org/googleslides/F4B400","https://slides.google.com/"],
+["Google Drive","productivity","https://cdn.simpleicons.org/googledrive/4285F4","https://drive.google.com/"],
+["Microsoft Word","productivity","https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-word.svg","https://www.microsoft.com/microsoft-365/word"],
+["PowerPoint","productivity","https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-powerpoint.svg","https://www.microsoft.com/microsoft-365/powerpoint"],
+["Outlook","communication","https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-outlook.svg","https://outlook.live.com/"],
+["Gmail","communication","https://cdn.simpleicons.org/gmail/EA4335","https://mail.google.com/"],
+["Slack","communication","https://cdn.simpleicons.org/slack/4A154B","https://slack.com/"],
+["Zoom","communication","https://cdn.simpleicons.org/zoom/0B5CFF","https://zoom.us/"],
+["Microsoft Teams","communication","https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-teams.svg","https://www.microsoft.com/microsoft-teams/"],
+["Canva","ai","https://cdn.simpleicons.org/canva/00C4CC","https://www.canva.com/"],
+["Gamma","ai","https://gamma.app/favicon.ico","https://gamma.app/"],
+["Gemini","ai","https://cdn.simpleicons.org/googlegemini/8E75B2","https://gemini.google.com/"],
+["Microsoft Copilot","ai","https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-copilot.svg","https://copilot.microsoft.com/"],
+["ChatGPT","ai","https://cdn.simpleicons.org/openai/FFFFFF","https://chatgpt.com/"],
+["Claude","ai","https://cdn.simpleicons.org/claude/D97757","https://claude.ai/"],
+["NotebookLM","ai","https://cdn.simpleicons.org/notebooklm/FFFFFF","https://notebooklm.google.com/"],
+["GitHub","portfolio","https://cdn.simpleicons.org/github/FFFFFF","https://github.com/"]
+];
+const systemList=document.getElementById("system-list");
+systems.forEach((s,i)=>{
+  const b=document.createElement("button");b.className="bubble";b.type="button";b.dataset.group=s[2];b.setAttribute("aria-pressed",s[0]==="Okta");
+  const im=document.createElement("img");im.src=s[3];im.alt="";im.loading="eager";im.decoding="async";
+  const fb=document.createElement("span");fb.className="logo-fallback";fb.textContent=s[0];
+  im.addEventListener("error",()=>im.classList.add("broken"));
+  im.addEventListener("load",()=>im.classList.remove("broken"));
+  b.append(im,fb,document.createTextNode(s[0]));b.addEventListener("click",()=>{document.querySelectorAll(".bubble").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");document.getElementById("system-category").textContent=s[4];document.getElementById("system-name").textContent=s[0];document.getElementById("system-description").textContent=s[5]});systemList.append(b);
 });
-
-const toolFilterButtons = [...document.querySelectorAll("[data-tool-filter]")];
-
-toolFilterButtons.forEach(button => {
-  button.addEventListener("click", () => {
-    const selected = button.dataset.toolFilter;
-    toolFilterButtons.forEach(item =>
-      item.setAttribute("aria-pressed", String(item === button))
-    );
-    toolCloud.querySelectorAll(".tool-chip").forEach(chip => {
-      chip.hidden = selected !== "all" && chip.dataset.toolCategory !== selected;
-      chip.style.removeProperty("--shift-x");
-      chip.style.removeProperty("--shift-y");
-    });
-  });
-});
-
-toolCloud.addEventListener("pointermove", event => {
-  if (event.pointerType === "touch") return;
-
-  toolCloud.querySelectorAll(".tool-chip:not([hidden])").forEach(chip => {
-    const rect = chip.getBoundingClientRect();
-    const dx = rect.left + rect.width / 2 - event.clientX;
-    const dy = rect.top + rect.height / 2 - event.clientY;
-    const distance = Math.hypot(dx, dy);
-    const radius = 125;
-    const push = distance < radius && distance > 0
-      ? ((radius - distance) / radius) * 9
-      : 0;
-
-    chip.style.setProperty("--shift-x", (dx / (distance || 1) * push) + "px");
-    chip.style.setProperty("--shift-y", (dy / (distance || 1) * push) + "px");
-  });
-});
-
-toolCloud.addEventListener("pointerleave", () => {
-  toolCloud.querySelectorAll(".tool-chip").forEach(chip => {
-    chip.style.removeProperty("--shift-x");
-    chip.style.removeProperty("--shift-y");
-  });
-});
+document.querySelectorAll("[data-filter]").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll("[data-filter]").forEach(x=>x.setAttribute("aria-pressed",String(x===btn)));document.querySelectorAll(".bubble").forEach(x=>x.hidden=btn.dataset.filter!=="all"&&x.dataset.group!==btn.dataset.filter)}));
+const toolList=document.getElementById("tool-list");
+tools.forEach(t=>{const a=document.createElement("a");a.className="tool-chip";a.dataset.category=t[1];a.href=t[3];a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label","Open "+t[0]+" website");const im=document.createElement("img");im.src=t[2];im.alt="";im.loading="eager";im.decoding="async";const fb=document.createElement("span");fb.className="logo-fallback";fb.textContent=t[0];im.addEventListener("error",()=>im.classList.add("broken"));im.addEventListener("load",()=>im.classList.remove("broken"));a.append(im,fb,document.createTextNode(t[0]));toolList.append(a)});
+document.querySelectorAll("[data-tool-filter]").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll("[data-tool-filter]").forEach(x=>x.setAttribute("aria-pressed",String(x===btn)));document.querySelectorAll(".tool-chip").forEach(x=>x.hidden=btn.dataset.toolFilter!=="all"&&x.dataset.category!==btn.dataset.toolFilter)}));
+document.getElementById("flag-filter").addEventListener("change",e=>{const rows=[...document.querySelectorAll("[data-flag]")];rows.forEach(r=>r.hidden=e.target.checked&&r.dataset.flag==="false");document.getElementById("demo-status").textContent=rows.filter(r=>!r.hidden).length+(e.target.checked?" flagged records shown.":" illustrative records shown.")});
 </script>
 </body>
 </html>
